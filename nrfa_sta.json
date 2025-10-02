@@ -1,0 +1,531 @@
+{
+  "type" : "FeatureCollection",
+  "crs" : {
+    "type" : "name",
+    "properties" : {
+      "name" : "EPSG:27700"
+    }
+  },
+  "features" : [
+    {
+      "type" : "Feature",
+      "id" : 0,
+      "geometry" : {
+        "type" : "MultiPoint",
+        "coordinates" : [
+          [
+            389996.25018199999,
+            642405.80975500005
+          ]
+        ]
+      },
+      "properties" : {
+        "FID" : 0,
+        "station_id" : 21035,
+        "name" : "Till at Heaton Mill",
+        "location" : "Heaton Mill",
+        "river" : "Till"
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 1,
+      "geometry" : {
+        "type" : "MultiPoint",
+        "coordinates" : [
+          [
+            616965.54780499998,
+            311271.534423
+          ]
+        ]
+      },
+      "properties" : {
+        "FID" : 1,
+        "station_id" : 34005,
+        "name" : "Tud at Costessey Park",
+        "location" : "Costessey Park",
+        "river" : "Tud"
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 2,
+      "geometry" : {
+        "type" : "MultiPoint",
+        "coordinates" : [
+          [
+            602088.15965199994,
+            318416.36464500002
+          ]
+        ]
+      },
+      "properties" : {
+        "FID" : 2,
+        "station_id" : 34014,
+        "name" : "Wensum at Swanton Morley Total",
+        "location" : "Swanton Morley Total",
+        "river" : "Wensum"
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 3,
+      "geometry" : {
+        "type" : "MultiPoint",
+        "coordinates" : [
+          [
+            636006.73020600004,
+            260105.22186600001
+          ]
+        ]
+      },
+      "properties" : {
+        "FID" : 3,
+        "station_id" : 35003,
+        "name" : "Alde at Farnham",
+        "location" : "Farnham",
+        "river" : "Alde"
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 4,
+      "geometry" : {
+        "type" : "MultiPoint",
+        "coordinates" : [
+          [
+            636020.23930699995,
+            258261.60888399999
+          ]
+        ]
+      },
+      "properties" : {
+        "FID" : 4,
+        "station_id" : 35004,
+        "name" : "Ore at Beversham",
+        "location" : "Beversham",
+        "river" : "Ore"
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 5,
+      "geometry" : {
+        "type" : "MultiPoint",
+        "coordinates" : [
+          [
+            407703.50877399999,
+            201329.25156100001
+          ]
+        ]
+      },
+      "properties" : {
+        "FID" : 5,
+        "station_id" : 39099,
+        "name" : "Ampney Brook at Ampney St Peter",
+        "location" : "Ampney St Peter",
+        "river" : "Ampney Brook"
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 6,
+      "geometry" : {
+        "type" : "MultiPoint",
+        "coordinates" : [
+          [
+            552499.45596000005,
+            158425.54896300001
+          ]
+        ]
+      },
+      "properties" : {
+        "FID" : 6,
+        "station_id" : 40013,
+        "name" : "Darent at Otford",
+        "location" : "Otford",
+        "river" : "Darent"
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 7,
+      "geometry" : {
+        "type" : "MultiPoint",
+        "coordinates" : [
+          [
+            485220.66617500002,
+            122903.323525
+          ]
+        ]
+      },
+      "properties" : {
+        "FID" : 7,
+        "station_id" : 41011,
+        "name" : "Rother at Iping Mill",
+        "location" : "Iping Mill",
+        "river" : "Rother"
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 8,
+      "geometry" : {
+        "type" : "MultiPoint",
+        "coordinates" : [
+          [
+            437895.91123099998,
+            139229.25494899999
+          ]
+        ]
+      },
+      "properties" : {
+        "FID" : 8,
+        "station_id" : 42012,
+        "name" : "Anton at Fullerton",
+        "location" : "Fullerton",
+        "river" : "Anton"
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 9,
+      "geometry" : {
+        "type" : "MultiPoint",
+        "coordinates" : [
+          [
+            433401.12966099998,
+            131332.10802799999
+          ]
+        ]
+      },
+      "properties" : {
+        "FID" : 9,
+        "station_id" : 42026,
+        "name" : "Wallop Brook at Bossington",
+        "location" : "Bossington",
+        "river" : "Wallop Brook"
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 10,
+      "geometry" : {
+        "type" : "MultiPoint",
+        "coordinates" : [
+          [
+            442149.70069799997,
+            142240.44519599999
+          ]
+        ]
+      },
+      "properties" : {
+        "FID" : 10,
+        "station_id" : 42027,
+        "name" : "Dever at Bransbury",
+        "location" : "Bransbury",
+        "river" : "Dever"
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 11,
+      "geometry" : {
+        "type" : "MultiPoint",
+        "coordinates" : [
+          [
+            409730.29310100002,
+            130804.92961399999
+          ]
+        ]
+      },
+      "properties" : {
+        "FID" : 11,
+        "station_id" : 43006,
+        "name" : "Nadder at Wilton",
+        "location" : "Wilton",
+        "river" : "Nadder"
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 12,
+      "geometry" : {
+        "type" : "MultiPoint",
+        "coordinates" : [
+          [
+            408624.110437,
+            134246.81972900001
+          ]
+        ]
+      },
+      "properties" : {
+        "FID" : 12,
+        "station_id" : 43008,
+        "name" : "Wylye at South Newton",
+        "location" : "South Newton",
+        "river" : "Wylye"
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 13,
+      "geometry" : {
+        "type" : "MultiPoint",
+        "coordinates" : [
+          [
+            416090.19874800002,
+            126362.35340000001
+          ]
+        ]
+      },
+      "properties" : {
+        "FID" : 13,
+        "station_id" : 43023,
+        "name" : "Ebble at Nunton Bridge",
+        "location" : "Nunton Bridge",
+        "river" : "Ebble"
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 14,
+      "geometry" : {
+        "type" : "MultiPoint",
+        "coordinates" : [
+          [
+            416080.471059,
+            108299.86878600001
+          ]
+        ]
+      },
+      "properties" : {
+        "FID" : 14,
+        "station_id" : 43025,
+        "name" : "Dockens Water at Moyles Court",
+        "location" : "Moyles Court",
+        "river" : "Dockens Water"
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 15,
+      "geometry" : {
+        "type" : "MultiPoint",
+        "coordinates" : [
+          [
+            257414.856929,
+            51114.915726300002
+          ]
+        ]
+      },
+      "properties" : {
+        "FID" : 15,
+        "station_id" : 47007,
+        "name" : "Yealm at Puslinch",
+        "location" : "Puslinch",
+        "river" : "Yealm"
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 16,
+      "geometry" : {
+        "type" : "MultiPoint",
+        "coordinates" : [
+          [
+            244578.60610500001,
+            94223.142663199993
+          ]
+        ]
+      },
+      "properties" : {
+        "FID" : 16,
+        "station_id" : 47025,
+        "name" : "Wolf at Germansweek",
+        "location" : "Germansweek",
+        "river" : "Wolf"
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 17,
+      "geometry" : {
+        "type" : "MultiPoint",
+        "coordinates" : [
+          [
+            222748.30888200001,
+            69817.532149000006
+          ]
+        ]
+      },
+      "properties" : {
+        "FID" : 17,
+        "station_id" : 48001,
+        "name" : "Fowey at Trekeivesteps",
+        "location" : "Trekeivesteps",
+        "river" : "Fowey"
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 18,
+      "geometry" : {
+        "type" : "MultiPoint",
+        "coordinates" : [
+          [
+            365291.42864200001,
+            452890.86863699998
+          ]
+        ]
+      },
+      "properties" : {
+        "FID" : 18,
+        "station_id" : 71015,
+        "name" : "Dunsop at Footholme Flume",
+        "location" : "Footholme Flume",
+        "river" : "Dunsop"
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 19,
+      "geometry" : {
+        "type" : "MultiPoint",
+        "coordinates" : [
+          [
+            346315.72302400001,
+            441126.87334799999
+          ]
+        ]
+      },
+      "properties" : {
+        "FID" : 19,
+        "station_id" : 72002,
+        "name" : "Wyre at St Michaels",
+        "location" : "St Michaels",
+        "river" : "Wyre"
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 20,
+      "geometry" : {
+        "type" : "MultiPoint",
+        "coordinates" : [
+          [
+            351231.29687999998,
+            440557.05267
+          ]
+        ]
+      },
+      "properties" : {
+        "FID" : 20,
+        "station_id" : 72007,
+        "name" : "Brock at upstream of A6",
+        "location" : "upstream of A6",
+        "river" : "Brock"
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 21,
+      "geometry" : {
+        "type" : "MultiPoint",
+        "coordinates" : [
+          [
+            351481.08880899998,
+            496096.87972500001
+          ]
+        ]
+      },
+      "properties" : {
+        "FID" : 21,
+        "station_id" : 73009,
+        "name" : "Sprint at Sprint Mill",
+        "location" : "Sprint Mill",
+        "river" : "Sprint"
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 22,
+      "geometry" : {
+        "type" : "MultiPoint",
+        "coordinates" : [
+          [
+            320898.80741100002,
+            494730.34199799999
+          ]
+        ]
+      },
+      "properties" : {
+        "FID" : 22,
+        "station_id" : 74008,
+        "name" : "Duddon at Ulpha",
+        "location" : "Ulpha",
+        "river" : "Duddon"
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 23,
+      "geometry" : {
+        "type" : "MultiPoint",
+        "coordinates" : [
+          [
+            360428.087467,
+            528324.77548399998
+          ]
+        ]
+      },
+      "properties" : {
+        "FID" : 23,
+        "station_id" : 76005,
+        "name" : "Eden at Temple Sowerby",
+        "location" : "Temple Sowerby",
+        "river" : "Eden"
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 24,
+      "geometry" : {
+        "type" : "MultiPoint",
+        "coordinates" : [
+          [
+            338980.56326199998,
+            557129.89379200002
+          ]
+        ]
+      },
+      "properties" : {
+        "FID" : 24,
+        "station_id" : 76007,
+        "name" : "Eden at Sheepmount",
+        "location" : "Sheepmount",
+        "river" : "Eden"
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 25,
+      "geometry" : {
+        "type" : "MultiPoint",
+        "coordinates" : [
+          [
+            346009.91162700002,
+            526276.679733
+          ]
+        ]
+      },
+      "properties" : {
+        "FID" : 25,
+        "station_id" : 76023,
+        "name" : "Dacre Beck at Dacre Bridge",
+        "location" : "Dacre Bridge",
+        "river" : "Dacre Beck"
+      }
+    }
+  ]
+}

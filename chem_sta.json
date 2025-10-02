@@ -1,0 +1,401 @@
+{
+  "type" : "FeatureCollection",
+  "crs" : {
+    "type" : "name",
+    "properties" : {
+      "name" : "EPSG:27700"
+    }
+  },
+  "features" : [
+    {
+      "type" : "Feature",
+      "id" : 0,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          636005.64549999998,
+          260099.01360000001
+        ]
+      },
+      "properties" : {
+        "FID" : 0,
+        "name" : "R.ALDE FARNHAM BRIDGE"
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 1,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          635947.1165,
+          258205.21479999999
+        ]
+      },
+      "properties" : {
+        "FID" : 1,
+        "name" : "R.ORE BEVERSHAM BRIDGE"
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 2,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          602028.37,
+          318344.67999999999
+        ]
+      },
+      "properties" : {
+        "FID" : 2,
+        "name" : "SWANTON MORLEY STW F/E"
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 3,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          617025.02029999997,
+          311243.61229999998
+        ]
+      },
+      "properties" : {
+        "FID" : 3,
+        "name" : "R.TUD COSTESSEY PARK BRIDGE"
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 4,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          602134.15590000001,
+          318471.51169999997
+        ]
+      },
+      "properties" : {
+        "FID" : 4,
+        "name" : "R.WENSUM SWANTON MORLEY BRIDGE"
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 5,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          389995.38390000002,
+          642405.25060000003
+        ]
+      },
+      "properties" : {
+        "FID" : 5,
+        "name" : "TILL @ HEATON MILL"
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 6,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          351190.5245,
+          440564.71389999997
+        ]
+      },
+      "properties" : {
+        "FID" : 6,
+        "name" : "RIVER BROCK AT A6 ROAD  BRIDGE"
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 7,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          346290.61359999998,
+          441168.68050000002
+        ]
+      },
+      "properties" : {
+        "FID" : 7,
+        "name" : "RIVER WYRE AT ST MICHAELS"
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 8,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          351327.70409999997,
+          495990.28570000001
+        ]
+      },
+      "properties" : {
+        "FID" : 8,
+        "name" : "RIVER SPRINT PTC RIVER KENT"
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 9,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          338448.80099999998,
+          556572.9693
+        ]
+      },
+      "properties" : {
+        "FID" : 9,
+        "name" : "CARLISLE STW STORM TANK EFFLUENT"
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 10,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          360390.50910000002,
+          528200.91150000005
+        ]
+      },
+      "properties" : {
+        "FID" : 10,
+        "name" : "RIVER EDEN AT TEMPLE SOWERBY"
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 11,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          339041.28360000002,
+          557157.11769999994
+        ]
+      },
+      "properties" : {
+        "FID" : 11,
+        "name" : "RIVER EDEN AT SHEEPMOUNT"
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 12,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          345980.6923,
+          526268.4362
+        ]
+      },
+      "properties" : {
+        "FID" : 12,
+        "name" : "DACRE BECK AT DACRE BRIDGE"
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 13,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          346029.62,
+          526282.23999999999
+        ]
+      },
+      "properties" : {
+        "FID" : 13,
+        "name" : "CASTLE BECK AT DACRE - CASTLE BECK"
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 14,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          552494.93469999998,
+          158400.9302
+        ]
+      },
+      "properties" : {
+        "FID" : 14,
+        "name" : "OTFORD GAUGING STATION"
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 15,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          433397.02590000001,
+          131334.30720000001
+        ]
+      },
+      "properties" : {
+        "FID" : 15,
+        "name" : "WALLOP BROOK BOSSINGTON"
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 16,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          437872.57140000002,
+          139460.9191
+        ]
+      },
+      "properties" : {
+        "FID" : 16,
+        "name" : "R ANTON FULLERTON"
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 17,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          442148.549,
+          142239.6709
+        ]
+      },
+      "properties" : {
+        "FID" : 17,
+        "name" : "R DEVER BRANSBURY"
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 18,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          442145.07049999997,
+          142237.33240000001
+        ]
+      },
+      "properties" : {
+        "FID" : 18,
+        "name" : "DEVER BRANSBURY"
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 19,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          409598.8346,
+          130921.6649
+        ]
+      },
+      "properties" : {
+        "FID" : 19,
+        "name" : "RIVER NADDER AT WILTON"
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 20,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          416287.14250000002,
+          108412.09940000001
+        ]
+      },
+      "properties" : {
+        "FID" : 20,
+        "name" : "DOCKENS WATER AT MOYLES COURT FB"
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 21,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          257401.7181,
+          51111.87674
+        ]
+      },
+      "properties" : {
+        "FID" : 21,
+        "name" : "R YEALM AT PUSLINCH GAUGING STN"
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 22,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          257721.0275,
+          51484.731110000001
+        ]
+      },
+      "properties" : {
+        "FID" : 22,
+        "name" : "YEALMPTON STW UWWTD CRUDE SEWAGE"
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 23,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          257694.2506,
+          51385.021419999997
+        ]
+      },
+      "properties" : {
+        "FID" : 23,
+        "name" : "YEALMPTON STW FE"
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 24,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          244607.38070000001,
+          94235.905350000001
+        ]
+      },
+      "properties" : {
+        "FID" : 24,
+        "name" : "RIVER WOLF AT WEEKS MILL BRIDGE"
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 25,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          407199.50469999999,
+          201756.943
+        ]
+      },
+      "properties" : {
+        "FID" : 25,
+        "name" : "AMPNEY BROOK BELOW AMPNEY MILL"
+      }
+    }
+  ]
+}

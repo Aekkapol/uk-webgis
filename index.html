@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <title>NRFA and Chemical stations on the river segments in the UK</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <style>
+        html,
+        body {
+            height: 100%;
+            margin: 0;
+        }
+
+        #map {
+            height: 100vh;
+            width: 100vw;
+        }
+
+        .map-title {
+            position: absolute;
+            z-index: 1000;
+            left: 50%;
+            top: 10px;
+            transform: translateX(-50%);
+            background: rgba(255, 255, 255, .95);
+            padding: 8px 14px;
+            border-radius: 10px;
+            font: 600 14px/1.2 system-ui, -apple-system, Segoe UI, Roboto, Arial;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, .15);
+        }
+
+        .legend {
+            background: #fff;
+            padding: 8px 10px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, .15);
+            font: 13px/1.2 system-ui, -apple-system, Segoe UI, Roboto, Arial;
+        }
+
+        .help {
+            background: #fff;
+            padding: 8px 10px;
+            border-radius: 10px;
+            max-width: 280px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, .15);
+            font: 13px/1.35 system-ui, -apple-system, Segoe UI, Roboto, Arial;
+        }
+
+        .legend-row {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin: 4px 0;
+        }
+
+        /* NRFA triangle icon (DivIcon) */
+        .nrfa-tri {
+            background: transparent;
+            border: none;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="map-title">NRFA and Chemical stations on the river segments in the UK</div>
+    <div id="map"></div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://unpkg.com/proj4@2.11.0/dist/proj4.js"></script>
+    <script src="https://unpkg.com/proj4leaflet@1.0.2/src/proj4leaflet.js"></script>
+
+    <script>
+        // EPSG:27700 (British National Grid)
+        proj4.defs("EPSG:27700",
+            "+proj=tmerc +lat_0=49 +lon_0=-2 +k=0.9996012717 +x_0=400000 +y_0=-100000 " +
+            "+ellps=airy +towgs84=446.448,-125.157,542.06,0.1502,0.2470,0.8421,-20.4894 +units=m +no_defs"
+        );
+
+        const map = L.map('map').setView([54.5, -2.5], 6);
+        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+            maxZoom: 19, attribution: '&copy; OpenStreetMap contributors'
+        }).addTo(map);
+        L.control.scale({ metric: true, imperial: false }).addTo(map);
+
+        // Styles
+        const styleSeg = { color: '#00bcd4', weight: 2, opacity: 0.9 };
+        const greenPt = (f, latlng) => L.circleMarker(latlng, {
+            radius: 6, color: '#111', weight: 1, fillColor: '#2ecc71', fillOpacity: 0.9
+        });
+
+        // NRFA triangle icon (SVG)
+        const triIcon = L.divIcon({
+            className: 'nrfa-tri',
+            html: `<svg width="18" height="16" viewBox="0 0 18 16" aria-hidden="true">
+               <polygon points="9,1 17,15 1,15"
+                        fill="#e74c3c" stroke="#111" stroke-width="1"/>
+             </svg>`,
+            iconSize: [18, 16],
+            iconAnchor: [9, 15],     // bottom center (tip)
+            popupAnchor: [0, -14]
+        });
+
+        // Helper for EPSG:27700 GeoJSON
+        async function loadProjLayer(path, options) {
+            const res = await fetch(path);
+            if (!res.ok) throw new Error(`Failed to load ${path}`);
+            const data = await res.json();
+            return L.Proj.geoJson(data, options);
+        }
+
+        (async () => {
+            // Chemical stations (circle)
+            const chem = await loadProjLayer('chem_sta.json', {
+                pointToLayer: greenPt,
+                onEachFeature: (f, lyr) => lyr.bindPopup(`<b>Chemical Station</b><br>${f.properties.name}`)
+            });
+
+            // NRFA stations (triangle)
+            const nrfa = await loadProjLayer('nrfa_sta.json', {
+                pointToLayer: (f, latlng) => L.marker(latlng, { icon: triIcon }),
+                onEachFeature: (f, lyr) => lyr.bindPopup(`<b>NRFA Station</b><br>${f.properties.name}`)
+            });
+
+            // River segments
+            const segs = await loadProjLayer('river_seg1km.json', {
+                style: styleSeg,
+                onEachFeature: (f, lyr) => lyr.bindPopup(`<b>River Segment</b><br>${f.properties.name}`)
+            });
+
+            // Add to map
+            segs.addTo(map);
+            chem.addTo(map);
+            nrfa.addTo(map);
+
+            // Layer control (river at bottom)
+            L.control.layers(
+                null,
+                {
+                    'NRFA Stations': nrfa,
+                    'Chemical Stations': chem,
+                    'River Segments': segs
+                },
+                { collapsed: false, position: 'topright' }
+            ).addTo(map);
+
+            // Fit to data
+            const group = L.featureGroup([segs, chem, nrfa]);
+            try { map.fitBounds(group.getBounds().pad(0.05)); } catch (e) { }
+
+            // Legend under checkboxes (add after layer control)
+            const legend = L.control({ position: 'topright' });
+            legend.onAdd = () => {
+                const div = L.DomUtil.create('div', 'legend');
+                div.innerHTML = `
+          <div class="legend-row">
+            <svg width="18" height="16"><polygon points="9,1 17,15 1,15" fill="#e74c3c" stroke="#111" stroke-width="1"/></svg>
+            <span>NRFA Station</span>
+          </div>
+          <div class="legend-row">
+            <svg width="18" height="16"><circle cx="9" cy="8" r="6" fill="#2ecc71" stroke="#111" stroke-width="1"/></svg>
+            <span>Chemical Station</span>
+          </div>
+          <div class="legend-row">
+            <svg width="28" height="12"><line x1="1" y1="6" x2="27" y2="6" stroke="#00bcd4" stroke-width="3"/></svg>
+            <span>River Segment</span>
+          </div>`;
+                return div;
+            };
+            legend.addTo(map);
+
+            // Help box
+            const help = L.control({ position: 'bottomright' });
+            help.onAdd = () => {
+                const div = L.DomUtil.create('div', 'help');
+                div.innerHTML = `
+          <b>How to use</b>
+          <ul style="margin:6px 0 0 18px; padding:0;">
+            <li>Toggle layers with the checkboxes (top-right).</li>
+            <li>Zoom with +/–, mouse wheel, or pinch; drag to pan.</li>
+            <li>Click any station or segment to see its name.</li>
+            <li>Use the scale bar (bottom-left) for distances.</li>
+          </ul>`;
+                return div;
+            };
+            help.addTo(map);
+        })().catch(err => {
+            console.error(err);
+            alert('Layer load error. Serve files over HTTP (e.g., python -m http.server) and check the console.');
+        });
+    </script>
+</body>
+
+</html>
